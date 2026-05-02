@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <logo>pexelsmatthewgoeckner30564765733506</logo>
+        <logoVersion>1</logoVersion>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>A centralized application for managing automotive warranty claims, enabling dealers to submit requests, validate eligibility, and streamline approval and resolution processes.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Electra   Warranty Claims</label>
+    <navType>Standard</navType>
+    <tabs>standard-home</tabs>
+    <tabs>standard-Account</tabs>
+    <tabs>standard-Contact</tabs>
+    <tabs>standard-Product2</tabs>
+    <tabs>standard-Asset</tabs>
+    <tabs>standard-Vehicle</tabs>
+    <tabs>standard-CodeSet</tabs>
+    <tabs>standard-ProductFaultCode</tabs>
+    <tabs>standard-ProductLaborCode</tabs>
+    <tabs>standard-CodeSetBundle</tabs>
+    <tabs>standard-WarrantyTerm</tabs>
+    <tabs>standard-Claim</tabs>
+    <tabs>standard-ClaimCoverage</tabs>
+    <tabs>Service_History__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Electra_Warranty_Claims_UtilityBar</utilityBar>
+</CustomApplication>

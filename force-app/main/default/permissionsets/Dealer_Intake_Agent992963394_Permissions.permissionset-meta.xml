@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Allows custom permissions for Agentforce Agent : Dealer_Intake_Agent&apos;s agent user : dealer_intake_agent@00dbm00000fnzgl816245584.ext.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Dealer_Intake_Agent992963394 Permissions</label>
+    <license>Einstein Agent</license>
+</PermissionSet>
